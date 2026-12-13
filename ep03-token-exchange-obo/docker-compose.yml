@@ -1,0 +1,13 @@
+services:
+  keycloak:
+    image: quay.io/keycloak/keycloak:latest
+    container_name: li-demo-keycloak
+    # token-exchange: habilita o grant_type de troca de token (RFC 8693)
+    # admin-fine-grained-authz: habilita a permissão client-to-client que
+    # restringe QUEM pode trocar token pra audiência de QUEM
+    command: start-dev --features=token-exchange:v1,admin-fine-grained-authz:v1
+    environment:
+      KEYCLOAK_ADMIN: admin
+      KEYCLOAK_ADMIN_PASSWORD: admin
+    ports:
+      - "8089:8080"
