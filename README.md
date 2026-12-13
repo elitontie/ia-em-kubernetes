@@ -31,6 +31,31 @@ flowchart LR
 
 Próximos episódios (mTLS/service mesh, RBAC de MCP, fechamento) serão adicionados aqui conforme publicados.
 
+## Como rodar
+
+Cada episódio é independente e autocontido — não precisa rodar os anteriores
+pra testar um específico. Clone o repositório, entre na pasta do episódio
+que quiser, e rode o script de teste:
+
+```bash
+git clone https://github.com/elitontie/ia-em-kubernetes.git
+cd ia-em-kubernetes/ep03-token-exchange-obo
+chmod +x run-test.sh
+./run-test.sh
+```
+
+Cada `run-test.sh` sobe os containers Docker necessários (Keycloak, SPIRE
+etc.), executa o teste exato descrito no artigo correspondente, imprime o
+resultado real (token decodificado, SVID emitido, o que for o caso) e **limpa
+tudo no final** — não deixa nada rodando pra trás. Pra ver exatamente o que o
+script faz antes de rodar, abra o `run-test.sh` da pasta — são poucas
+dezenas de linhas, comentadas.
+
+Requisito único: Docker funcionando (`docker info` sem erro). Em alguns
+episódios há um aviso específico sobre Docker Desktop vs. Docker Engine
+nativo — leia o `README.md` da pasta antes de rodar, se o teste falhar de
+forma estranha.
+
 ## Requisitos
 
 - Docker (todos os episódios)
