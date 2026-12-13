@@ -28,7 +28,7 @@ flowchart LR
 | 2 | OIDC dá identidade real ao agente de faturamento | [`ep02-oidc-keycloak/`](./ep02-oidc-keycloak) | [LinkedIn](https://www.linkedin.com/pulse/o-agente-de-faturamento-agora-tem-uma-identidade-verdade-eliton-lopes-3zlnf/) |
 | 3 | Token exchange / On-Behalf-Of fecha a segunda pergunta | [`ep03-token-exchange-obo/`](./ep03-token-exchange-obo) | [LinkedIn](https://www.linkedin.com/pulse/cadeia-agora-sabe-quem-pediu-o-reembolso-falta-algu%C3%A9m-eliton-lopes-mpoaf/) |
 | 4 | SPIFFE/SPIRE resolve o "secret zero" | [`ep04-spiffe-spire-secret-zero/`](./ep04-spiffe-spire-secret-zero) | [LinkedIn](https://www.linkedin.com/pulse/os-epis%C3%B3dios-2-e-3-escondiam-um-segredo-est%C3%A1tico-meio-eliton-lopes-mbvmf) |
-| 5 | mTLS/service mesh: a mesma identidade (SVID) também fecha o canal de transporte, não só autentica | _ainda não criada_ | pendente |
+| 5 | mTLS/service mesh: a mesma identidade (SVID) também fecha o canal de transporte, não só autentica | [`ep05-mtls-service-mesh/`](./ep05-mtls-service-mesh) | em breve |
 | 6 | RBAC de MCP: granularidade por ferramenta (o agente só tem a tool que precisa, não todas) | _ainda não criada_ | pendente |
 | 7 | Fechamento: volta ao cenário do episódio 1 e mostra o que mudou com as 6 camadas | _ainda não criada_ | pendente |
 
