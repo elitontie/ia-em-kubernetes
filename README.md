@@ -29,7 +29,7 @@ flowchart LR
 | 3 | Token exchange / On-Behalf-Of fecha a segunda pergunta | [`ep03-token-exchange-obo/`](./ep03-token-exchange-obo) | [LinkedIn](https://www.linkedin.com/pulse/cadeia-agora-sabe-quem-pediu-o-reembolso-falta-algu%C3%A9m-eliton-lopes-mpoaf/) |
 | 4 | SPIFFE/SPIRE resolve o "secret zero" | [`ep04-spiffe-spire-secret-zero/`](./ep04-spiffe-spire-secret-zero) | [LinkedIn](https://www.linkedin.com/pulse/os-epis%C3%B3dios-2-e-3-escondiam-um-segredo-est%C3%A1tico-meio-eliton-lopes-mbvmf) |
 | 5 | mTLS/service mesh: a mesma identidade (SVID) também fecha o canal de transporte, não só autentica | [`ep05-mtls-service-mesh/`](./ep05-mtls-service-mesh) | em breve |
-| 6 | RBAC de MCP: granularidade por ferramenta (o agente só tem a tool que precisa, não todas) | _ainda não criada_ | pendente |
+| 6 | RBAC de MCP: granularidade por ferramenta (o agente só tem a tool que precisa, não todas) | [`ep06-rbac-mcp/`](./ep06-rbac-mcp) | em breve |
 | 7 | Fechamento: volta ao cenário do episódio 1 e mostra o que mudou com as 6 camadas | _ainda não criada_ | pendente |
 
 Tabela mostra o plano completo da temporada 1, mesmo o que ainda não foi
