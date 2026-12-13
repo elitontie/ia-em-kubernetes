@@ -36,6 +36,14 @@ Tabela mostra o plano completo da temporada 1, mesmo o que ainda não foi
 escrito/testado — pra ficar claro onde a série está indo, sem fingir que já
 está pronto.
 
+> [!NOTE]
+> Até o fechamento da temporada, a ideia é sair dos testes de mecanismo
+> isolado (Keycloak sozinho, SPIRE sozinho) e montar o cenário com uma
+> aplicação real: os dois agentes (atendimento e faturamento) rodando de
+> verdade, conversando via A2A, com MCP, protegidos pelas camadas já
+> testadas nos episódios anteriores. Isso deve começar a aparecer a partir
+> do episódio 5 (mTLS exige dois serviços reais se autenticando entre si).
+
 ## Como rodar
 
 Cada episódio é independente e autocontido — não precisa rodar os anteriores
