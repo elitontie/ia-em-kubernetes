@@ -27,8 +27,9 @@ flowchart LR
 | 1 | O problema: chat, MCP, A2A, duas perguntas sem resposta | [`ep01-identidade-sa-kubernetes/`](./ep01-identidade-sa-kubernetes) | [LinkedIn](https://www.linkedin.com/pulse/um-atendente-pediu-reembolso-em-nome-do-cliente-dois-agentes-lopes-gy7pf/) |
 | 2 | OIDC dá identidade real ao agente de faturamento | [`ep02-oidc-keycloak/`](./ep02-oidc-keycloak) | [LinkedIn](https://www.linkedin.com/pulse/o-agente-de-faturamento-agora-tem-uma-identidade-verdade-eliton-lopes-3zlnf/) |
 | 3 | Token exchange / On-Behalf-Of fecha a segunda pergunta | [`ep03-token-exchange-obo/`](./ep03-token-exchange-obo) | [LinkedIn](https://www.linkedin.com/pulse/cadeia-agora-sabe-quem-pediu-o-reembolso-falta-algu%C3%A9m-eliton-lopes-mpoaf/) |
+| 4 | SPIFFE/SPIRE resolve o "secret zero" | [`ep04-spiffe-spire-secret-zero/`](./ep04-spiffe-spire-secret-zero) | em breve |
 
-Próximos episódios (SPIFFE/SPIRE, mTLS/service mesh, RBAC de MCP, fechamento) serão adicionados aqui conforme publicados.
+Próximos episódios (mTLS/service mesh, RBAC de MCP, fechamento) serão adicionados aqui conforme publicados.
 
 ## Requisitos
 
